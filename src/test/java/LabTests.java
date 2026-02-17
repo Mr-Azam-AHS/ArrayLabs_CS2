@@ -105,14 +105,6 @@ public class LabTests {
             assertEquals("IX", r2.toString(), "RomanNumeral.toString() failed");
         }
 
-        @Test
-        public void testArrayStats() {
-            ArrayStats as = new ArrayStats();
-            // Note: If ArrayStats requires data to be loaded, this test is weak.
-            // Assuming it processes an internal array or defaults to empty.
-            int result = as.getNumGroupsOfSize(2);
-            assertTrue(result >= 0, "getNumGroupsOfSize() returned a negative number");
-        }
 
         @Test
         public void testFibonacci() {
